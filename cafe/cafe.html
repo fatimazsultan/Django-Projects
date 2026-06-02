@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cafe</title>
+    <link rel="stylesheet" href="cafe.css">
+</head>
+<body>
+    <header>
+        <h1>Book Cafe</h1>
+        <h3>About us:</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates a sint porro, numquam, id quam ipsa ducimus incidunt et necessitatibus, provident minus fuga velit maiores molestias quo facilis sit sapiente.</p>
+
+    </header>
+    
+    <nav>
+        <a>Home</a>
+        <a>Menu</a>
+        <a>Special</a>
+        <a>Contact</a>
+    </nav>
+    
+    <section class="hero">
+        <h2>Welcome to Book Cafe</h2>
+        <p>Your perfect coffee place with fav book</p>
+        <button id="orderBtn" onclick="">Order Now</button>
+    </section>
+
+    <section id="menu">
+        <h2>Coffe Menu</h2>
+        <div class="card">
+            <h3>Espresso</h3>
+            <p>Rs 350</p>
+        </div>
+        <div class="card">
+            <h3>Latte</h3>
+            <p>Rs 450</p>
+        </div>
+        <div class="card">
+            <h3>Cappuccino</h3>
+            <p>Rs 400</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Drink Information:</h2>
+        <table border="1">
+            <tr>
+                <th>Drink</th>
+                <th>Ingredient</th>
+            </tr>
+            <tr>
+                <td>Latte</td>
+                <td>Milk + Espresso</td>
+            </tr>
+            <tr>
+                <td>Mango Shake</td>
+                <td>Milk + Mango</td>
+            </tr>
+        </table>
+    </section>
+
+    <section class="special">
+        <h2>Special Drink</h2>
+        <p>Matcha Latte - Rs 550</p>
+    </section>
+
+    <section id="order">
+        <h2>Place your order here.</h2>
+        <form id="orderForm">
+            <label>Name:</label>
+            <input type="text" id="name" placeholder="Enter your name"><br>
+            <label>Select Drink</label>
+            <select>
+                <option>Espresso</option>
+                <option>Latte</option>
+                <option>Mango Shake</option>
+            </select><br><br>
+
+            <label>Option:</label>
+            <label><input type="radio" name="delivery">Dine in</label>
+            <label><input type="radio" name="delivery">Take away</label><br>
+            <input type="submit" value="Submit Order">
+        </form>
+    </section>
+
+    <footer>
+        <p>@BookCafe</p>
+    </footer>
+
+
+    <script src="cafe.js"></script>
+</body>
+</html>

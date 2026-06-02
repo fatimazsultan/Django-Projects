@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="header">
+        <img src="welcome.jpg" alt="Welcome">
+    </div>
+    <div class="container">
+        <form id="bikeform">
+
+<label>Name:</label>
+<input type="text" id="name"><br><br>
+
+<label>Mailing Address:</label>
+<input type="email" id="email"><br><br>
+
+<label>What is overall opinion of this website?</label><br>
+
+High <input type="radio" name="opinion"><br>
+Average <input type="radio" name="opinion"><br>
+Low <input type="radio" name="opinion"><br><br>
+
+<label>Additional Comments</label><br>
+<textarea id="comments"></textarea><br><br>
+
+<label>How did you learn about this website?</label>
+<select id="source">
+<option value="">Select</option>
+<option>Word of mouth</option>
+<option>Social Media</option>
+<option>Advertisement</option>
+<option>Other</option>
+</select>
+
+<br><br>
+
+<button type="button" onclick="validateForm()">Submit Order</button>
+
+</form>
+    </div>
+
+    <h1>Picture Album</h1><br>
+    <div class="container">
+        <div class="tabs">
+            <button onclick="showImage('birthday')">Birthday</button>
+            <button onclick="showImage('pets')">Pet</button>
+            <button onclick="showImage('cars')">Car</button>
+        </div>
+        <br><br>
+        <div class="image-box">
+            <img id="albumImage" src="" alt="Album Image">
+        </div>
+    </div>
+<script src="script.js"></script>
+</body>
+
+</html>

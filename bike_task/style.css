@@ -1,0 +1,72 @@
+body
+{
+    background-color: #66cc66;
+    font-family: Times New Roman;
+    margin-left: 10px;
+}
+
+.header img
+{
+    width: 400px;
+}
+
+.instruction
+{
+    color: blue;
+    font-size: 18px;
+}
+
+.form-row
+{
+    margin-top: 15px;
+}
+
+label
+{
+    font-weight: bold;
+}
+
+input[type="text"]
+{
+    margin-left: 10px;
+    height: 20px;
+}
+
+.long-input
+{
+    width: 250px;
+}
+
+textarea
+{
+    width: 300px;
+    height: 80px;
+    margin-top: 5px;
+}
+
+select
+{
+    margin-left: 10px;
+}
+
+.validate-text
+{
+    color: blue;
+    margin-top: 15px;
+}
+
+.buttons
+{
+    margin-top: 10px;
+}
+
+input[type="reset"],
+input[type="submit"],
+input[type="button"]
+{
+    margin-right: 5px;
+}
+
+h1{
+    background-color: azure;
+}

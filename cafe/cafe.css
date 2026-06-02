@@ -1,0 +1,82 @@
+body{
+    font-family: Arial;
+    background-color: burlywood;
+    margin: 10px;
+}
+
+header{
+    background-color: rgb(169, 169, 109);
+    color: rgb(125, 51, 51);
+    padding: 20px;
+}
+
+nav{
+    background-color: saddlebrown;
+    padding: 10px;
+}
+
+nav a{
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+nav a:hover{
+    color:black;
+}
+
+section{
+    padding:20px;
+}
+
+.card{
+    background-color: rgb(169, 132, 101);
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin: 10px;
+    display: inline-block;
+    width:auto;
+}
+
+table{
+    margin:auto;
+}
+
+.special{
+    background-color: rgb(151, 71, 71);
+    text-align: center;
+    padding: 10px ;
+    margin:0px;
+}
+
+form{
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    border-color: black;
+    align-items: flex-start;
+    display: flex;
+    flex-direction: column;
+}
+
+footer{
+    background-color: saddlebrown;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+button{
+    background-color: royalblue;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    padding: 10px;
+    margin-top: 10px;
+}
+
